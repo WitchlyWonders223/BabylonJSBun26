@@ -22,7 +22,7 @@ Bun.serve({
     let path = url.pathname;
 
     if (path === "/") {
-        path = "/testcard/index.html";
+        path = "/testcard1/index.html";
     }
 
     const filePath = `.${path}`;
