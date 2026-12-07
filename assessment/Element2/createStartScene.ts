@@ -178,6 +178,8 @@ function createHouses(scene: Scene, style: number) {
     places.push([2, (15 * Math.PI) / 16, -2.1, -0.5]);
     places.push([1, (5 * Math.PI) / 4, 0, -1]);
     places.push([1, Math.PI + Math.PI / 2.5, 0.5, -3]);
+    places.push([2, Math.PI + Math.PI / 2.2, -1, -9]);
+    places.push([1, Math.PI + Math.PI / 2.1, -1, -5]);
     places.push([2, Math.PI + Math.PI / 2.1, 0.75, -5]);
     places.push([1, Math.PI + Math.PI / 2.25, 0.75, -7]);
     places.push([2, Math.PI + Math.PI / 1.3, -0.75, 7]);
@@ -189,7 +191,7 @@ function createHouses(scene: Scene, style: number) {
     places.push([1, Math.PI / -1.7, -4.75, 5]);
     places.push([2, -Math.PI / 3, 5.25, 2]);
     places.push([1, -Math.PI / 3, 6, 4]);
-    places.push([1, -Math.PI / -3, -6, -4]);
+    places.push([2, -Math.PI / 4, -9, -4]);
 
     for (let i = 0; i < places.length; i++) {
       if (places[i]![0] === 1) {
