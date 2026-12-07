@@ -1,10 +1,25 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <base href="/assessment/element3/">
-        <meta charset="UTF-8">
+        <base href="/assessment/Element3/">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Element 3</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM"
+          crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsiF"
+          crossorigin="anonymous"></script>
     </head>
-    <body> <div id="3d"></div> </body>
+    <header>
+    <div class="container-fluid py-5 text-start text-sm-center" style="background-color: #d0e6fc;">
+        <h1 class="display-5 fw-bold">Element 3: Box Walker</h1>
+        <p class="col-md-8 fs-4">Base: Player06 </p> 
+        <p class="col-md-8 fs-4"> Changes: I applied collisions to the heightmapped floor instead of using the original collider plane using an example from Babylon's own documentation, this caused bugs with the UI not detecting the boxes so I removed the UI instead of addressing the bugs due to being short on time.</p>
+        <li><a href="/assessment/index.html">Home</a></li>
+    </div>
+</header>
+</body>
 </html>
 <script type="module" src="./index.ts"></script>

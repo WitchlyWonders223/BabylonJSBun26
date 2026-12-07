@@ -23,9 +23,12 @@ export interface SceneData {
       sphere?:   Mesh;
       box?:      Mesh
       box2?:     Mesh;
+      box3?:     Mesh;
       torus1?:    Mesh;
       torus2?:    Mesh;
       torus3?:    Mesh;
+      torus4?:    Mesh;
+      torus5?:    Mesh;
       tube?:     Mesh; 
       camera?:   Camera;
 }

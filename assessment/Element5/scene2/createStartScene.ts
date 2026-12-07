@@ -87,7 +87,7 @@ function createRoof(scene: Scene) {
     tessellation: 3,
   });
   roof.scaling.x = 1;
-  roof.scaling.y = 2.21;
+  roof.scaling.y = 2.25;
   roof.scaling.z = 2.5;
   roof.rotation.z = Math.PI / 2;
   roof.position.y = 2.3;
@@ -104,10 +104,26 @@ function createLight(scene: Scene) {
   return light;
 }
 
-function createBox(scene: Scene) {
+function createBox1(scene: Scene) {
   let box = MeshBuilder.CreateBox("box", { size: 1.9 }, scene);
   box.position.y = 1;
   return box;
+}
+
+function createBox2(scene: Scene) {
+  let box1 = MeshBuilder.CreateBox("box", { size: 2.25, height: 0.8 }, scene);
+  box1.position.y = 0.35;
+  var texture = new StandardMaterial("reflective", scene);
+  texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
+  texture.diffuseColor = new Color3(1, 1, 1);
+  box1.material = texture;
+  return box1;
+}
+
+function createBox3(scene: Scene) {
+  let box3 = MeshBuilder.CreateBox("box", { size: 2.5, height: 0.2 }, scene);
+  box3.position.y = 0.3;
+  return box3;
 }
 
 function createGround(scene: Scene) {
@@ -149,7 +165,9 @@ export default function createStartScene(engine: Engine) {
   sceneData.cylinder4 = createCylinder4(sceneData.scene);
   sceneData.roof = createRoof(sceneData.scene);
   sceneData.light = createLight(sceneData.scene);
-  sceneData.box = createBox(sceneData.scene);
+  sceneData.box = createBox1(sceneData.scene);
+  sceneData.box2 = createBox2(sceneData.scene);
+  sceneData.box3 = createBox3(sceneData.scene);
   sceneData.ground = createGround(sceneData.scene);
   sceneData.camera = createArcRotateCamera(sceneData.scene);
   return sceneData;
