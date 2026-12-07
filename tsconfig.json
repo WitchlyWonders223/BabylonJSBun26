@@ -31,5 +31,8 @@
   "**/*.ts",
   "**/*.tsx",
   "declarations.d.ts" 
+  ],
+  "exclude": [
+    "assessment/Element5/scene4/createStartScene.ts"
   ]
 }

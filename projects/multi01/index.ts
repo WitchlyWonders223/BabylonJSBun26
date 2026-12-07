@@ -1,5 +1,5 @@
 import { Engine} from "@babylonjs/core";
-import createScene1  from "./scene1/createStartScene";
+import createScene1  from "./scene1/createStArtScene";
 import createScene2  from "./scene2/createStartScene";
 import createScene3  from "./scene3/createStartScene";
 import createScene4  from "./scene4/createStartScene";
