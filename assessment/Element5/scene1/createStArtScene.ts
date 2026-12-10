@@ -13,14 +13,14 @@ import {
 
 import { type SceneData } from "../interfaces";
 
-function createBox(scene: Scene) {
-  let box = MeshBuilder.CreateBox("box", { size: 1.25, height: 0.8 }, scene);
-  box.position.y = 0.35;
+function createBox1(scene: Scene) {
+  let box1 = MeshBuilder.CreateBox("box", { size: 1.25, height: 0.8 }, scene);
+  box1.position.y = 0.35;
   var texture = new StandardMaterial("reflective", scene);
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
-  box.material = texture;
-  return box;
+  box1.material = texture;
+  return box1;
 }
 
 function createBox2(scene: Scene) {
@@ -80,7 +80,7 @@ function createArcRotateCamera(scene: Scene) {
 export default function createStartScene(engine: Engine) {
   let sceneData: SceneData = { scene: new Scene(engine) };
 
-  sceneData.box = createBox(sceneData.scene);
+  sceneData.box = createBox1(sceneData.scene);
   sceneData.box2 = createBox2(sceneData.scene);
   sceneData.light = createLight(sceneData.scene);
   sceneData.capsule = createCapsule(sceneData.scene);

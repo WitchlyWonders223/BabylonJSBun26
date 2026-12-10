@@ -19,7 +19,7 @@ function createTorus1(scene: Scene) {
     scene,
   );
   torus1.position.x = 0;
-  torus1.position.y = 1;
+  torus1.position.y = 1.3;
   torus1.position.z = 0;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -37,7 +37,7 @@ function createTorus2(scene: Scene) {
     scene,
   );
   torus2.position.x = 0;
-  torus2.position.y = 1.5;
+  torus2.position.y = 1.8;
   torus2.position.z = 0;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -55,7 +55,7 @@ function createTorus3(scene: Scene) {
     scene,
   );
   torus3.position.x = 0;
-  torus3.position.y = 2;
+  torus3.position.y = 2.3;
   torus3.position.z = 0;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -64,6 +64,61 @@ function createTorus3(scene: Scene) {
   torus3.material = texture;
 
   return torus3;
+}
+
+function createTorus4(scene: Scene) {
+  let torus4 = MeshBuilder.CreateTorus(
+    "torus4",
+    { diameter: 2.5, thickness: 0.3, tessellation: 10 },
+    scene,
+  );
+  torus4.position.x = 0;
+  torus4.position.y = 1.8;
+  torus4.position.z = 0;
+  torus4.rotation.x = Math.PI / 2;
+
+  var texture = new StandardMaterial("reflective", scene);
+  texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
+  texture.diffuseColor = new Color3(1, 1, 1);
+  torus4.material = texture;
+
+  return torus4;
+}
+
+function createTorus5(scene: Scene) {
+  let torus5 = MeshBuilder.CreateTorus(
+    "torus5",
+    { diameter: 2.5, thickness: 0.3, tessellation: 10 },
+    scene,
+  );
+  torus5.position.x = 0;
+  torus5.position.y = 1.8;
+  torus5.position.z = 0;
+  torus5.rotation.x = Math.PI / 2;
+  torus5.rotation.y = Math.PI / 2;
+
+  var texture = new StandardMaterial("reflective", scene);
+  texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
+  texture.diffuseColor = new Color3(1, 1, 1);
+  torus5.material = texture;
+
+  return torus5;
+}
+
+function createBox1(scene: Scene) {
+  let box1 = MeshBuilder.CreateBox("box", { size: 1.25, height: 0.8 }, scene);
+  box1.position.y = 0.35;
+  var texture = new StandardMaterial("reflective", scene);
+  texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
+  texture.diffuseColor = new Color3(1, 1, 1);
+  box1.material = texture;
+  return box1;
+}
+
+function createBox2(scene: Scene) {
+  let box2 = MeshBuilder.CreateBox("box", { size: 1.5, height: 0.2 }, scene);
+  box2.position.y = 0.3;
+  return box2;
 }
 
 function createLight(scene: Scene) {
@@ -78,7 +133,7 @@ function createSphere(scene: Scene) {
     { diameter: 2, segments: 32 },
     scene,
   );
-  sphere.position.y = 1.5;
+  sphere.position.y = 1.8;
   return sphere;
 }
 
@@ -119,6 +174,10 @@ export default function createStartScene(engine: Engine) {
   sceneData.torus1 = createTorus1(sceneData.scene);
   sceneData.torus2 = createTorus2(sceneData.scene);
   sceneData.torus3 = createTorus3(sceneData.scene);
+  sceneData.torus4 = createTorus4(sceneData.scene);
+  sceneData.torus5 = createTorus5(sceneData.scene);
+  sceneData.box = createBox1(sceneData.scene);
+  sceneData.box2 = createBox2(sceneData.scene);
   sceneData.light = createLight(sceneData.scene);
   sceneData.sphere = createSphere(sceneData.scene);
   sceneData.ground = createGround(sceneData.scene);
