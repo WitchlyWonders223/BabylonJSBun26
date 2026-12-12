@@ -22,7 +22,7 @@ Bun.serve({
     let path = url.pathname;
 
     if (path === "/") {
-        path = "/assessment/index.html";
+        path = "/index.html";
     } else if (path.endsWith("/")) {
         // Serve index.html for directory requests
         path = path + "index.html";
