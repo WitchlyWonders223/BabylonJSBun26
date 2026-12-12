@@ -19,7 +19,7 @@ function createTorus1(scene: Scene) {
     scene,
   );
   torus1.position.x = 0;
-  torus1.position.y = 1.3;
+  torus1.position.y = 0.8;
   torus1.position.z = 0;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -37,7 +37,7 @@ function createTorus2(scene: Scene) {
     scene,
   );
   torus2.position.x = 0;
-  torus2.position.y = 1.8;
+  torus2.position.y = 1.3;
   torus2.position.z = 0;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -55,7 +55,7 @@ function createTorus3(scene: Scene) {
     scene,
   );
   torus3.position.x = 0;
-  torus3.position.y = 2.3;
+  torus3.position.y = 1.8;
   torus3.position.z = 0;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -73,7 +73,7 @@ function createTorus4(scene: Scene) {
     scene,
   );
   torus4.position.x = 0;
-  torus4.position.y = 1.8;
+  torus4.position.y = 1.3;
   torus4.position.z = 0;
   torus4.rotation.x = Math.PI / 2;
 
@@ -92,7 +92,7 @@ function createTorus5(scene: Scene) {
     scene,
   );
   torus5.position.x = 0;
-  torus5.position.y = 1.8;
+  torus5.position.y = 1.3;
   torus5.position.z = 0;
   torus5.rotation.x = Math.PI / 2;
   torus5.rotation.y = Math.PI / 2;
@@ -107,7 +107,7 @@ function createTorus5(scene: Scene) {
 
 function createBox1(scene: Scene) {
   let box1 = MeshBuilder.CreateBox("box", { size: 1.25, height: 0.8 }, scene);
-  box1.position.y = 0.35;
+  box1.position.y = -0.12;
   var texture = new StandardMaterial("reflective", scene);
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
@@ -117,7 +117,7 @@ function createBox1(scene: Scene) {
 
 function createBox2(scene: Scene) {
   let box2 = MeshBuilder.CreateBox("box", { size: 1.5, height: 0.2 }, scene);
-  box2.position.y = 0.3;
+  box2.position.y = -0.12;
   return box2;
 }
 
@@ -133,7 +133,7 @@ function createSphere(scene: Scene) {
     { diameter: 2, segments: 32 },
     scene,
   );
-  sphere.position.y = 1.8;
+  sphere.position.y = 1.3;
   return sphere;
 }
 
@@ -147,8 +147,8 @@ function createGround(scene: Scene) {
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
   ground.material = texture;
+  ground.position.y = -0.5;
   return ground;
-  
 }
 
 function createArcRotateCamera(scene: Scene) {

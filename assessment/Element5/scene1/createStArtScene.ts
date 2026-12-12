@@ -15,7 +15,7 @@ import { type SceneData } from "../interfaces";
 
 function createBox1(scene: Scene) {
   let box1 = MeshBuilder.CreateBox("box", { size: 1.25, height: 0.8 }, scene);
-  box1.position.y = 0.35;
+  box1.position.y = -0.12;
   var texture = new StandardMaterial("reflective", scene);
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
@@ -25,7 +25,7 @@ function createBox1(scene: Scene) {
 
 function createBox2(scene: Scene) {
   let box2 = MeshBuilder.CreateBox("box", { size: 1.5, height: 0.2 }, scene);
-  box2.position.y = 0.3;
+  box2.position.y = -0.12;
   return box2;
 }
 
@@ -42,7 +42,7 @@ function createCapsule(scene: Scene) {
     scene
   );
   capsule.position.x = 0;
-  capsule.position.y = 2.5;
+  capsule.position.y = 2;
   capsule.position.z = 0;
 
   return capsule;
@@ -58,6 +58,7 @@ function createGround(scene: Scene) {
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
   ground.material = texture;
+  ground.position.y = -0.5;
   return ground;
 }
 function createArcRotateCamera(scene: Scene) {

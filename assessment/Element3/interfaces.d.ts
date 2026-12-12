@@ -9,6 +9,7 @@ import {
 } from "@babylonjs/core";
 
 export interface SceneData {
+      [x: string]: any;
       scene: Scene;
       light?: HemisphericLight;
       largeground?: PhysicsAggregate;

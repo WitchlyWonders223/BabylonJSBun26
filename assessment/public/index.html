@@ -2,57 +2,102 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assessment</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <div class="container-md py-5 text-start text-sm-center" style="background-color: #d0e6fc;">
-        <h1 class="display-5 fw-bold text-sm-center ">JavaScript Fundamentals Assessment</h1>
-        <p class="col-md-13 fs-4 text-sm-center">Name: Kristof Nemeth Banner ID: B01859969</p>
-        <nav class="navbar navbar-light bg-light">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">
-                    <img src="public/assets/icon.png" alt="" width="30" height="24"
-                        class="d-inline-block align-text-top">
-                    3D Scenes
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link active" href="/assessment/">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/assessment/public/Element1/">Element 1: The Gyrosphere</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/assessment/public/Element2/">Element 2: The Night Village</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/assessment/public/Element3/">Element 3: Box Walker</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/assessment/public/Element4/">Element 4: Sliding Boxes</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/assessment/public/Element5/">Element 5: Statue Gallery</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+  <div class="container-fluid py-5 text-start text-sm-center" style="background-color: #d0e6fc;">
+    <h1 class="display-5 fw-bold text-sm-center ">JavaScript Fundamentals Assessment</h1>
+    <p class="col-md-13 fs-4 text-sm-center">Name: Kristof Nemeth Banner ID: B01859969</p>
+    <nav class="navbar navbar-light bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          Home
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="/public/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Element1/">Element 1: The Gyrosphere</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Element2/">Element 2: Stargazer Village</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Element3/">Element 3: Box Walker</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Element4/">Element 4: Sliding Boxes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/Element5/">Element 5: Statue Gallery</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+  </div>
+  </nav>
+
+  <div class="container-fluid mt-3">  
+    <div class="col"> 
+        <div class = "row-sm-4"> 
+          <h1 class="display-7 fw-bold" >Element 1: The Gyrosphere</h1>
+          <p class = "col-md-13 fs-4 fw-bold" >Base: Rotation01</p>
+          <p class ="col-md-13 fs-4">This scene demonstrates the the rotation of static meshes using a <font color = green>Quaternion.RotationAxis</font> and <font color = "green">Vector3(0, 0, 1).normalize()</font> it also showcases the enteraction of lights, shadows and simple <font color = "green">PBRMaterials</font>.</p>
+          <p class = "col-md-13 fs-4 fw-bold" >My Changes:</p>
+          <p class ="col-md-13 fs-4">After removing the box mesh I removed the ground and added a space themed skybox then placed a torus around the remaining sphere and set it to rotate around the sphere along all 3 XYZ axes using <font color = "green">Vector3(1, 1, 1).normalize()</font> so it doesn't just spin in a single direction then I got a little carried away kept adding more torus meshes while messed with the lighting colours, I then decided to make the sphere's material green using <font color="green">.emissiveColor = new Color3(0.2, 0.8, 0.2);</font> so it stands out more in the purple lighting scene </p>
+        </div>
+        <div class = "row-sm-4"> 
+          <h1 class="display-7 fw-bold" >Element 2: Stargazer Village</h1>
+          <p class = "col-md-13 fs-4 fw-bold" >Base: Village</p>
+          <p class ="col-md-13 fs-4">This scene shows a village of houses on a grassy field made up of a heightmapped terrain plane and surrounded with 2D billboard sprite trees beneath a cloudy sky, the village itself constructed using <font color ="green">Mesh.MergeMeshes</font> to combine the roof and house meshes in two different styles and duplicated using <font color="green">.createInstance("house" + i)</font> to create a set of streets there is also a button in the top right corner that toggles a looping sound of birds sing.</p>
+          <p class = "col-md-13 fs-4 fw-bold" >My Changes:</p>
+          <p class ="col-md-13 fs-4">I reused the skybox texture from the previous element and dimmed the lighting of the scene to create a night time atmosphere, while searching for sounds I found a music box track that I thought would suit the new atmosphere of the scene, after all that I started trying to add a few extra houses, this proved to be exceptionally difficult as I had no way to see where the houses would end up while adjusting their position and rotation values.</p>
+        </div>
+        <div class = "row-sm-4"> 
+          <h1 class="display-7 fw-bold" >Element 3: Box Walker</h1>
+          <p class = "col-md-13 fs-4 fw-bold" >Base: Player06</p>
+          <p class ="col-md-13 fs-4">This scene showcases the type of interactive real-time physics simulations possible with Babylon.JS featuring a controllable character and pair of boxes and some trees and I UI elemet that tracks the amount of collisions of both boxes using <font color = "green">.setCollisionCallbackEnabled(true)</font>.</p>
+          <p class = "col-md-13 fs-4 fw-bold" >My Changes:</p>
+          <p class ="col-md-13 fs-4">Noticing that the player and the boxes would often go past the ground collider and fall through the ground I started looking for a way to add collisions to the heightmapped terrain model instead of using the flat box collision at the centre of the scene which I found a great example for on the Babylon.JS Playground where I was able to see how to set up a <font color="green">PhysicsAggregate</font> with a <font color="green">PhysicsShapeType.MESH</font> to allow for more accurate ground collisions, however this did appear to mess with the UI so I just removed the UI elements instead of dealing with figuring out how to fix that. </p>
+        </div>
+        <div class = "row-sm-4"> 
+          <h1 class="display-7 fw-bold" >Element 4: Sliding Boxes</h1>
+          <p class = "col-md-13 fs-4 fw-bold" >Base: Frames01</p>
+          <p class ="col-md-13 fs-4">This scene has a box move between two coodinates along the Z axis using <font color="green">Animation.ANIMATIONTYPE_FLOAT</font> above a larger sphere.</p>
+          <p class = "col-md-13 fs-4 fw-bold" >My Changes:</p>
+          <p class ="col-md-13 fs-4">I removed the sphere and replaced it with two more boxes and decided to have all three of them represent each axis and I then also recoloured them with emmissives to make them more eye catching</p>
+        </div>
+        <div class = "row-sm-4"> 
+          <h1 class="display-7 fw-bold" >Element 5: The Statue Gallery</h1>
+          <p class = "col-md-13 fs-4 fw-bold" >Base: Multi01</p>
+          <p class ="col-md-13 fs-4">This scene showcases being able to load one scene from another using GUI elements.</p>
+          <p class ="col-md-13 fs-4">Scene 1: A box and a sphere.</p>
+          <p class ="col-md-13 fs-4">Scene 2: A cylinder and a sphere.</p>
+          <p class ="col-md-13 fs-4">Scene 3: A torus and a sphere.</p>
+          <p class ="col-md-13 fs-4">Scene 4: A tube and a sphere.</p>
+          <p class = "col-md-13 fs-4 fw-bold" >My Changes:</p>
+          <p class ="col-md-13 fs-4">This scene is one of my favourites because it really allowed me to explore how to create different shapes by combining basic meshes to add more interest to the scenes that already existed within this example so I added a 5th scene however after finishing Scene 3 I couldn't come up with anything for the 4th and 5th scenes so I just removed both of them to save time.</p>
+          <p class ="col-md-13 fs-4">Scene 1: I removed all the meshes except for the ground which I textured with the reflective texture used in this example to make it look as though its made of stone and started looking through the Shapes01 example to see what I could use when the tapered capsule caught my attention so I took that example and started making a pedestal for it to stand on out of two boxes reducing the height value of one of them to to create a decorative trim around the middle of the larger one.</p>
+          <p class ="col-md-13 fs-4">Scene 2: I only removed the sphere this time and then I began arranging 4 cylinders in a square in the middle of the scene adding a box in the middle of them and then scaling it up to meet the pillars, I then decided that this shape should be a house so I referenced the roof meshes from the Village example to create a roof for this scene which I carefully scalled and positioned to be in line with the pillars for a seemless look.</p>
+          <p class ="col-md-13 fs-4">Scene 3: I decided to use what the scene had given me and take inspiration from Element 1 by placing the Torus around the sphere, I only initially only started with 3 rings around the middle of the sphere but then I got the idea to try and set it apart from the first example so I added two more toruses and flipped them along the X and Y axes to create the look of a cage around the sphere and then in keeping with the statue theming I duplicated the pedestal from Scene 1, I then also transferred it to Scene 2 and turned it into a trim around the bottom of the house.</p>
+        </div>
     </div>
-    </nav>
+  </div>
 
 </body>
-
 </html>
+<script type="module" src="./index.js"></script>

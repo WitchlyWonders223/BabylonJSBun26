@@ -45,7 +45,7 @@ function createTerrain(scene: Scene) {
       minHeight: 0,
       maxHeight: 10,
        onReady: (mesh) => {
-          var gag = new PhysicsAggregate(largeGround, PhysicsShapeType.MESH, {mass: 0}, scene);
+          var groundcollision = new PhysicsAggregate(largeGround, PhysicsShapeType.MESH, {mass: 0}, scene);
           largeGround.position.y = -8.3;
         },
       },

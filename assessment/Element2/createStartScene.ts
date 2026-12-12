@@ -267,8 +267,8 @@ function createAudioButton(scene: Scene) {
   button.fontSize = 24;
   button.horizontalAlignment = Control.HORIZONTAL_ALIGNMENT_RIGHT;
   button.verticalAlignment = Control.VERTICAL_ALIGNMENT_TOP;
-  button.leftInPixels = -20;
-  button.topInPixels = 20;
+  button.leftInPixels = -10;
+  button.topInPixels = 58;
   button.onPointerUpObservable.add(async () => {
     button.isEnabled = false;
     try {

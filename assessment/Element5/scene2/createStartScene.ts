@@ -19,7 +19,7 @@ function createCylinder1(scene: Scene) {
     scene,
   );
   cylinder1.position.x = 1;
-  cylinder1.position.y = 1;
+  cylinder1.position.y = 0.5;
   cylinder1.position.z = 1;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -36,7 +36,7 @@ function createCylinder2(scene: Scene) {
     scene,
   );
   cylinder2.position.x = -1;
-  cylinder2.position.y = 1;
+  cylinder2.position.y = 0.5;
   cylinder2.position.z = -1;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -53,7 +53,7 @@ function createCylinder3(scene: Scene) {
     scene,
   );
   cylinder3.position.x = 1;
-  cylinder3.position.y = 1;
+  cylinder3.position.y = 0.5;
   cylinder3.position.z = -1;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -70,7 +70,7 @@ function createCylinder4(scene: Scene) {
     scene,
   );
   cylinder4.position.x = -1;
-  cylinder4.position.y = 1;
+  cylinder4.position.y = 0.5;
   cylinder4.position.z = 1;
 
   var texture = new StandardMaterial("reflective", scene);
@@ -90,7 +90,7 @@ function createRoof(scene: Scene) {
   roof.scaling.y = 2.25;
   roof.scaling.z = 2.5;
   roof.rotation.z = Math.PI / 2;
-  roof.position.y = 2.3;
+  roof.position.y = 1.8;
   var texture = new StandardMaterial("reflective", scene);
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
@@ -106,13 +106,13 @@ function createLight(scene: Scene) {
 
 function createBox1(scene: Scene) {
   let box = MeshBuilder.CreateBox("box", { size: 1.9 }, scene);
-  box.position.y = 1;
+  box.position.y = 0.5;
   return box;
 }
 
 function createBox2(scene: Scene) {
   let box1 = MeshBuilder.CreateBox("box", { size: 2.25, height: 0.8 }, scene);
-  box1.position.y = 0.35;
+  box1.position.y = -0.2;
   var texture = new StandardMaterial("reflective", scene);
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
@@ -122,7 +122,7 @@ function createBox2(scene: Scene) {
 
 function createBox3(scene: Scene) {
   let box3 = MeshBuilder.CreateBox("box", { size: 2.5, height: 0.2 }, scene);
-  box3.position.y = 0.3;
+  box3.position.y = -0.2;
   return box3;
 }
 
@@ -136,6 +136,7 @@ function createGround(scene: Scene) {
   texture.ambientTexture = new Texture("./assets/reflectivity.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
   ground.material = texture;
+  ground.position.y = -0.5;
   return ground;
 }
 
